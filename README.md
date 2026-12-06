@@ -1,11 +1,20 @@
+```systemverilog
+module milo #(
+  parameter string UNI   = "AGH University of Kraków",
+  parameter string MAJOR = "Applied Informatics",
+  parameter int    YEAR  = 3
+)(
+  input  logic clk,         // coffee
+  input  logic rst_n,       // sleep (rarely asserted)
+  input  logic [7:0] ideas,
+  output logic fpga_designs,
+  output logic c_code,
+  output logic embedded_stuff
+);
+  always_ff @(posedge clk)
+    if (ideas) {fpga_designs, c_code, embedded_stuff} <= '1;
+endmodule
 ```
-    __  ____ __      ____      ___
-   /  |/  (_) /___  / __ \_  _<  /
-  / /|_/ / / / __ \/ / / / |/_/ / 
- / /  / / / / /_/ / /_/ />  </ /  
-/_/  /_/_/_/\____/\____/_/|_/_/   
-```
-
 <div align="center">
 
 **Hi, I'm Milo 👋 · Applied Informatics student @ AGH University of Kraków**
