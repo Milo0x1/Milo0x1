@@ -1,18 +1,9 @@
 ```systemverilog
-module milo #(
-  parameter string UNI   = "AGH University of Kraków",
-  parameter string MAJOR = "Applied Informatics",
-  parameter int    YEAR  = 3
-)(
-  input  logic clk,         // coffee
-  input  logic rst_n,       // sleep (rarely asserted)
-  input  logic [7:0] ideas,
-  output logic fpga_designs,
-  output logic c_code,
-  output logic embedded_stuff
+module milo (
+  input  logic coffee,
+  output logic fpga, c, embedded
 );
-  always_ff @(posedge clk)
-    if (ideas) {fpga_designs, c_code, embedded_stuff} <= '1;
+  assign {fpga, c, embedded} = {3{coffee}};
 endmodule
 ```
 <div align="center">
