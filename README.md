@@ -18,7 +18,7 @@ but I'm also happy writing software in C++, Java or Python.
 ---
 
 ### 🌍 Open source
-- [openFPGALoader](https://github.com/trabucayre/openFPGALoader): SPI flash sector erase fix{https://github.com/trabucayre/openFPGALoader/pull/766}
+- [openFPGALoader](https://github.com/trabucayre/openFPGALoader): SPI flash sector erase fix(https://github.com/trabucayre/openFPGALoader/pull/766 )
 
 ### 🏆 Hackathons
 
